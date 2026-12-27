@@ -7,4 +7,5 @@
 :align: left
 ```
 \
-Je suis étudiant(e) en bachelor en **[nom du programme]** à l'**UNIL**, avec un intérêt particulier pour **[domaine principal / spécialisation]**.
+Je suis étudiant(e) en bachelor en **Géoscience** à l'**UNIL**, avec un intérêt particulier pour **Géographie environnement et société**.
+Mon projet de géoinformatique a comme but de 
