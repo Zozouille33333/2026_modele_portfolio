@@ -14,6 +14,6 @@ L’objectif est simple : vous permettre de créer rapidement un site web conten
 │   └── img
 │      └── ma_photo.png
 ```
-
+Portfolio de géoinformatique – UNIL – 2026
 Plus d'informations concernant l'utilisation de ce répertoire sont disponibles dans l'[étape II du projet](https://gse-unil.github.io/2026_Geoinformatique_II/project/etape2/).
 
