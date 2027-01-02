@@ -75,6 +75,6 @@ Téléchargement du ZIP : **LIEN\_ONEDRIVE\_A\_REMPLACER**
 
 *Figure 7 – Chaîne de géotraitements du projet individuel.*
 
-
-
+### Utilisation de l'ia
+L'utilisation de l'IA dans ce travail a été utilisé comme outil d'assistance, notamment pour compléter les géodonnés, pour une aide dans les codes python et pour une aide lors de la structuration du travail.
 
