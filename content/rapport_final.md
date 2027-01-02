@@ -41,7 +41,8 @@ La densité officielle, arrondie au dixième, implique une incertitude d'arrondi
 
 Le projet empaqueté contient le GeoPackage, le notebook maître, le projet QGIS, les métadonnées, les figures, le README et le fichier d'environnement. Les sources détaillées et les licences sont documentées dans le dossier documentation.
 
-Téléchargement du ZIP : **LIEN\_ONEDRIVE\_A\_REMPLACER**
+Téléchargement du ZIP : 
+[Télécharger mon projet complet (.zip)](https://unils-my.sharepoint.com/:u:/r/personal/zoe_derron_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fzoe%5Fderron%5Funil%5Fch%2FDocuments%2FG%C3%A9oinfo2%2Fprojet%20perso%2FDERRONZOE%5Ffriperies%5FLausanne%2FDerron%5FZoe%5Fprojet%2Ezip&parent=%2Fpersonal%2Fzoe%5Fderron%5Funil%5Fch%2FDocuments%2FG%C3%A9oinfo2%2Fprojet%20perso%2FDERRONZOE%5Ffriperies%5FLausanne&share=cQqG79frqdsWRaaIDtmtslOEEgUDPHdvRBCJAT1zKg5Do0HlIQ)
 
 ## Figures et annexe méthodologique
 
