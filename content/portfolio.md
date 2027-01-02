@@ -1,6 +1,7 @@
 # Portfolio de compétences
 
-**Orientation :**
+**Orientation :** 
+Géographie, environnement et société
 
 [Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
 
