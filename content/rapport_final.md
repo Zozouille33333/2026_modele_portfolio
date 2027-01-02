@@ -68,8 +68,12 @@ Téléchargement du ZIP : **LIEN\_ONEDRIVE\_A\_REMPLACER**
 ![Incertitudes](img/06_incertitudes.png)
 
 *Figure 6 – Incertitudes associées aux prédictions.*
+
 ### Schéma de la chaîne de prétraitement
 
+![Chaîne de géotraitements](img/schema_geotraitements.png)
+
+*Figure 7 – Chaîne de géotraitements du projet individuel.*
 
 
 
