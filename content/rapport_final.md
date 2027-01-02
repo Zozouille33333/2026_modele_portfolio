@@ -45,35 +45,32 @@ Téléchargement du ZIP : **LIEN\_ONEDRIVE\_A\_REMPLACER**
 
 ## Figures et annexe méthodologique
 
-!\[Commerces recensés](img/01\_commerces.png)
+![Commerces recensés](img/01_commerces.png)
 
-!\[Couverture des transports publics](img/02\_accessibilite.png)
+*Figure 1 – Répartition des friperies à Lausanne.*
 
-!\[Analyse exploratoire](img/03\_exploration.png)
+![Accessibilité](img/02_accessibilite.png)
 
-!\[Résidus](img/04\_residus.png)
+*Figure 2 – Accessibilité aux transports publics.*
 
-!\[Prédictions](img/05\_predictions.png)
+![Analyse exploratoire](img/03_exploration.png)
 
-!\[Incertitude](img/06\_incertitudes.png)
+*Figure 3 – Relations entre les variables explicatives et le nombre de friperies. Sources : Ville de Lausanne, OFT, OpenStreetMap et inventaire des commerces. Réalisation : Zoé Derron, décembre 2026.*
 
+![Résidus](img/04_residus.png)
+
+*Figure 4 – Répartition spatiale des résidus.*
+
+![Prédictions](img/05_predictions.png)
+
+*Figure 5 – Nombre de friperies prédit par quartier.*
+
+![Incertitudes](img/06_incertitudes.png)
+
+*Figure 6 – Incertitudes associées aux prédictions.*
 ### Schéma de la chaîne de prétraitement
 
-```mermaid
-flowchart TD
-    A\[Secteurs statistiques] --> B\[Déduplication]
-    B --> C\[Fusion par quartier]
-    D\[Démographie 2025] --> E\[Jointure par numéro]
-    C --> E
-    F\[Inventaire des commerces] --> G\[Jointure spatiale et comptage]
-    C --> G
-    H\[Points OFT] --> I\[Filtre des arrêts et buffers 300 m]
-    I --> J\[Intersection et taux de couverture]
-    C --> J
-    E --> K\[Tableau par quartier]
-    G --> K
-    J --> K
-    K --> L\[Régression et test]
-    L --> M\[Prédictions, résidus, intervalles]
-```
+
+
+
 
